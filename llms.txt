@@ -3,7 +3,7 @@
 > Applied AI developer and technical project manager. Daniel Boles builds LLM systems, agent governance, evaluation and language technology, and publishes the code with its test results.
 
 - Sole developer of a private production AI editing and translation suite: 59 Python packages and more than 10,000 automated tests. The suite stays private because it is company work; the public repositories below show the same method.
-- 40 of 41 translations passed automated QA with a local Qwen model, against 33 of 41 for retrieval alone.
+- 41 of 41 translations passed automated QA with a local Qwen model, against 34 of 41 for retrieval alone.
 - An audit of an earlier review found 9 of 14 citation identifiers wrong.
 - Method: each project starts with a question and a written design; coding agents implement it under test suites and review gates; every change faces tests or an evaluation; failures are recorded with their numbers.
 - Contact: daniel@danboles.me
